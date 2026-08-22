@@ -1,0 +1,15 @@
+
+CREATE DATABASE CollegeDB;
+USE CollegeDB;
+
+CREATE TABLE Student (
+    StudentID INT PRIMARY KEY,
+    StudentName VARCHAR(20) NOT NULL,
+    Gender VARCHAR(10),
+    DepartmentID INTEGER(5));
+DESC STUDENT;
+INSERT STUDENT VALUES ('1001","ARUL","MALE","101")
+                    ("1002","DIVYA","FEMALE","102")
+                    ("1003","KARTHICK","MALE","101")
+SELECT * FROM STUDENT
+    DESC STUDENT;
