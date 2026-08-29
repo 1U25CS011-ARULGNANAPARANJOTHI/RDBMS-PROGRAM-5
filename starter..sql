@@ -10,7 +10,7 @@ CREATE TABLE Student (
 
 DESC STUDENT;
 
-INSERT STUDENT VALUES ('1001","ARUL","MALE","101")
+INSERT STUDENT VALUES ('1001","ARUN","MALE","101")
                     ("1002","DIVYA","FEMALE","102")
                     ("1003","KARTHICK","MALE","101")
 
